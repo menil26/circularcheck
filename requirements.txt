@@ -1,0 +1,6 @@
+google-genai
+pypdf
+numpy
+python-telegram-bot
+watchdog
+python-dotenv
